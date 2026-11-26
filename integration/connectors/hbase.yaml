@@ -1,0 +1,10 @@
+connector:
+  type: hbase
+  version: "7.3.2"
+  settings:
+    zkQuorum: "${HBASE_ZK_QUORUM}"
+    znodeParent: "${HBASE_ZNODE_PARENT:/hbase}"
+  harvest:
+    - namespaces
+    - tables
+    - columnFamilies

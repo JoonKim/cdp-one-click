@@ -1,0 +1,21 @@
+# Authoritative cluster topology for CDP 7.3.2 Private Cloud (Common Data Catalog)
+# Copied into offline-bundle/02-cluster/definitions/ at release.
+apiVersion: catalog.cdp.private/v1
+kind: ServiceBundle
+metadata:
+  name: common-data-catalog-stack
+  cdpVersion: "7.3.2"
+spec:
+  deploymentModel: private_cloud
+  minimumNodes:
+    edge: 1
+    core: 3
+  services:
+    hdfs: { replicas: 3 }
+    hbase: { replicas: 3 }
+    impala: { replicas: 2 }
+    kafka: { replicas: 3 }
+  mappingFromCdpOneClick:
+    data-mart.json: impala
+    kafka.json: kafka
+    op-db-phoenix.json: hbase

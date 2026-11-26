@@ -1,0 +1,1 @@
+Optional Cloudera Manager recipes for catalog stack hooks (post-install). Add `.sh` recipes here in P1.

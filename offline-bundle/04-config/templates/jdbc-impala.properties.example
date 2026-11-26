@@ -1,0 +1,3 @@
+jdbc.url=jdbc:impala://${IMPALA_COORDINATOR_HOST}:21050/default;AuthMech=1
+jdbc.user=${CATALOG_DB_USER}
+# jdbc.password set via env at runtime, not in git

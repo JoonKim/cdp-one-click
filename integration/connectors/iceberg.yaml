@@ -1,0 +1,7 @@
+connector:
+  type: iceberg
+  version: "7.3.2"
+  via: impala-hms
+  harvest:
+    - icebergTables
+    - snapshots

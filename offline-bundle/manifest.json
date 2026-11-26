@@ -1,0 +1,36 @@
+{
+  "bundle_version": "0.1.0",
+  "cdp_version": "7.3.2",
+  "deployment_model": "private_cloud",
+  "cloudera_manager_minimum": "7.11.3",
+  "rhel_target": "8.8",
+  "catalog_artifact": "03-catalog/static",
+  "created_utc": "2026-11-26T03:01:43Z",
+  "notes": "Scaffold generated for Common Data Catalog. Binary parcels and OCI images are placeholders until downloaded in build zone.",
+  "files": [
+    {
+      "path": "offline-bundle/README.md",
+      "role": "operator_summary"
+    },
+    {
+      "path": "offline-bundle/02-cluster/definitions/private-cloud-7.3.2-catalog-stack.yaml",
+      "role": "cluster_topology"
+    },
+    {
+      "path": "offline-bundle/03-catalog/static/index.html",
+      "role": "catalog_ui_placeholder"
+    },
+    {
+      "path": "offline-bundle/04-config/templates/catalog.env.example",
+      "role": "config_template"
+    },
+    {
+      "path": "offline-bundle/05-sample-data/kafka/topic-schemas.json",
+      "role": "sample_metadata"
+    },
+    {
+      "path": "offline-bundle/06-runbook/00-preflight.md",
+      "role": "runbook"
+    }
+  ]
+}

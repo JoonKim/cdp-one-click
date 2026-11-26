@@ -1,0 +1,17 @@
+{
+  "topics": [
+    {
+      "name": "catalog.demo.orders",
+      "partitions": 3,
+      "replication_factor": 3,
+      "value_schema": {
+        "type": "record",
+        "name": "Order",
+        "fields": [
+          {"name": "order_id", "type": "long"},
+          {"name": "customer_id", "type": "string"}
+        ]
+      }
+    }
+  ]
+}

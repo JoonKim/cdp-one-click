@@ -1,0 +1,9 @@
+connector:
+  type: kafka
+  version: "7.3.2"
+  settings:
+    bootstrapServers: "${KAFKA_BOOTSTRAP}"
+  harvest:
+    - topics
+    - partitions
+    - schemas

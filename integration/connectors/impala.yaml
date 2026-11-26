@@ -1,0 +1,10 @@
+connector:
+  type: impala
+  version: "7.3.2"
+  settings:
+    coordinator: "${IMPALA_COORDINATOR_HOST}"
+    port: 21050
+  harvest:
+    - databases
+    - tables
+    - views

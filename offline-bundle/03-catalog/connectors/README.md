@@ -1,0 +1,1 @@
+Connector JARs and stub configs ship here after P2 build. See `integration/connectors/`.

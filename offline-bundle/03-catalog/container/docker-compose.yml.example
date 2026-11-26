@@ -1,0 +1,9 @@
+# Optional catalog container deploy — copy to docker-compose.yml and set env from 04-config/templates
+services:
+  catalog:
+    image: common-data-catalog:0.1.0
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./config/catalog.env:/etc/catalog/catalog.env:ro
+    restart: unless-stopped

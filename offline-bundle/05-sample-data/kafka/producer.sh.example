@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Run on node A — set BOOTSTRAP and truststore paths locally
+set -euo pipefail
+BOOTSTRAP="${KAFKA_BOOTSTRAP:?set KAFKA_BOOTSTRAP}"
+# kafka-console-producer with appropriate security flags for your cluster
+echo "orders-producer-placeholder" | kafka-console-producer --broker-list "$BOOTSTRAP" --topic catalog.demo.orders

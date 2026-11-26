@@ -1,0 +1,1 @@
+# Pin offline copies of jq/yq here when bundling tools/ for air-gap jump hosts.

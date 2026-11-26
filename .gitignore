@@ -1,0 +1,23 @@
+# Secrets and local config
+*.env
+!*.env.example
+catalog.env
+credentials
+*.keytab
+*.pem
+*.p12
+.cdp/
+.aws/
+
+# Binaries (populate in build zone)
+offline-bundle/01-platform/parcels/**
+offline-bundle/01-platform/images/**
+offline-bundle/01-platform/cm-installer/**
+!offline-bundle/01-platform/**/README.md
+
+# Node build
+node_modules/
+dist/
+
+# OS
+.DS_Store

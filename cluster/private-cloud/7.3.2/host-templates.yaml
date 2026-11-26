@@ -1,0 +1,17 @@
+hostTemplates:
+  edge:
+    cpu: 8
+    memoryGi: 32
+    diskGi: 500
+    roles: [gateway, catalog-ui]
+  core:
+    cpu: 16
+    memoryGi: 64
+    diskGi: 2000
+    roles: [datanode, regionserver, impala-executor, kafka-broker]
+  coordinator:
+    cpu: 16
+    memoryGi: 64
+    diskGi: 1000
+    roles: [impala-coordinator]
+    count: 1
